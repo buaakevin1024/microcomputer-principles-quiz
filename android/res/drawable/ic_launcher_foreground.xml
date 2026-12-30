@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 芯片引脚 -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M42,27 V35 M50,27 V35 M58,27 V35 M66,27 V35 M42,73 V81 M50,73 V81 M58,73 V81 M66,73 V81 M27,42 H35 M27,50 H35 M27,58 H35 M27,66 H35 M73,42 H81 M73,50 H81 M73,58 H81 M73,66 H81"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.2" />
+    <!-- 芯片主体 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M41,35 H67 A6,6 0 0,1 73,41 V67 A6,6 0 0,1 67,73 H41 A6,6 0 0,1 35,67 V41 A6,6 0 0,1 41,35 Z" />
+    <!-- 对勾 -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M44,54.5 L51,61.5 L64.5,46.5"
+        android:strokeColor="#2563EB"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="5.2" />
+</vector>

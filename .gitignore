@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local Android build outputs and signing material (never publish)
+android/build/
+android/keystore/
+android/keystore-local/
+*.p12
+*.jks
+*.keystore
+keystore.properties
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
